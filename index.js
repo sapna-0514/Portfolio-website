@@ -198,7 +198,7 @@ emailjs.send(
     if(window.scrollY>400){
         topBtn.classList.add('visible');
     }else{
-        topBt .classList.remove('visible');
+        topBtn.classList.remove('visible');
     }
  });
 
