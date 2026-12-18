@@ -257,12 +257,12 @@
     padding: 80px 24px;
  }
 
- .skills-section h2{
+ .skill-section h2{
     text-align: center;
     font-size: 2rem;
     margin-bottom: 48px;
     color: var(--text);
- }
+}
  .skills-grid{
     display:grid;
     grid-template-columns: 1fr 1fr;
@@ -280,6 +280,19 @@
     margin-bottom: 10px;
     font-weight: 500;
  }
+/* Updated categorized skills design */
+.skill-item p {
+    margin-top: 12px;
+    line-height: 1.8;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.skill-top span:first-child {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+}
  .skill-pct{
     color:var(--accent);
     font-size: 0.9rem;
