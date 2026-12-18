@@ -58,9 +58,8 @@ const roles = [
   'Java & C++ Programmer 💻',
   'Problem Solver 🧩',
   'AI/ML Explorer 🤖',
-  'Open to Internships 💼',
-  'Book Lover 📚',
-  'Dancer 🎶'
+  'AI Intern at Infosys 🎓',
+  'Open to Internships 💼'
 ];
 
   let roleIndex=0;
