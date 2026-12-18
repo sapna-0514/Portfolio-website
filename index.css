@@ -703,3 +703,196 @@
     color: #f87171;
 }
 
+
+/* =====================================
+   UPDATED PROFESSIONAL HOME PAGE
+===================================== */
+
+.hero-section {
+    max-width: 1200px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 110px 30px 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 700px;
+}
+
+.hero-greeting {
+    color: var(--accent2);
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.hero-name {
+    font-size: clamp(2.8rem, 5vw, 4.2rem);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 18px;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        var(--accent2)
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-role {
+    font-size: 1.35rem;
+    color: var(--accent2);
+    font-weight: 600;
+    min-height: 42px;
+    margin-bottom: 16px;
+}
+
+.hero-sub {
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 22px;
+    max-width: 650px;
+}
+
+.hero-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.hero-highlights span {
+    padding: 8px 13px;
+    border-radius: 20px;
+    background: rgba(108, 99, 255, 0.12);
+    border: 1px solid rgba(108, 99, 255, 0.25);
+    color: var(--text);
+    font-size: 0.8rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.hero-social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.hero-social-links a {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.hero-social-links a:hover {
+    color: var(--accent2);
+}
+
+.hero-image {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.image-ring {
+    width: 310px;
+    height: 310px;
+}
+
+.hero-image-badge {
+    position: absolute;
+    bottom: 15px;
+    left: -30px;
+    padding: 12px 18px;
+
+    background: #171e35;
+    border: 1px solid rgba(108, 99, 255, 0.4);
+    border-radius: 12px;
+
+    color: var(--text);
+    font-size: 0.85rem;
+    font-weight: 600;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.hero-image-badge span {
+    margin-right: 5px;
+}
+
+/* Tablet */
+@media(max-width: 900px) {
+    .hero-section {
+        gap: 35px;
+    }
+
+    .image-ring {
+        width: 240px;
+        height: 240px;
+    }
+}
+
+/* Mobile */
+@media(max-width: 768px) {
+    .hero-section {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 110px 20px 60px;
+        gap: 35px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-name {
+        font-size: 2.7rem;
+    }
+
+    .hero-role {
+        font-size: 1.1rem;
+    }
+
+    .hero-highlights,
+    .hero-buttons,
+    .hero-social-links {
+        justify-content: center;
+    }
+
+    .image-ring {
+        width: 210px;
+        height: 210px;
+    }
+
+    .hero-image-badge {
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: -18px;
+        white-space: nowrap;
+    }
+}
+
+@media(max-width: 400px) {
+    .hero-name {
+        font-size: 2.3rem;
+    }
+
+    .hero-buttons .btn {
+        padding: 10px 15px;
+        font-size: 0.8rem;
+    }
+}
